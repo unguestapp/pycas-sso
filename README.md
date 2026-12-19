@@ -1,3 +1,7 @@
+**Disclaimer: The project has been migrated to the repository: [github.com/Eryux/pycas-sso](https://github.com/Eryux/pycas-sso).**
+
+---
+
 # PyCAS-SSO
 
 [![PyPI](https://img.shields.io/badge/PyPI-pycas--sso-blue)](https://pypi.org/project/pycas-sso/)
